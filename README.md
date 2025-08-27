@@ -22,8 +22,34 @@ Una vez instalado, el controlador MASCHINE JAM funcionará con las funcionalidad
 - Carpeta `Stable/` para versiones estables de algunos módulos.
 - Carpeta `utils/` para utilidades adicionales.
 
-## Créditos
-Desarrollado por paulposada.
+
+## Debugging remoto con remote_pdb.py
+
+Este proyecto incluye `remote_pdb.py`, que permite hacer debug remoto usando telnet. Esto es útil para depurar scripts de Ableton Live.
+
+### ¿Cómo usar remote_pdb?
+
+1. **Agrega en tu código la siguiente línea donde quieras iniciar el debug:**
+   ```python
+   from remote_pdb import set_trace
+   set_trace()
+   ```
+   Puedes pasar argumentos como `host` y `port` si lo necesitas, por ejemplo: `set_trace(host="127.0.0.1", port=4444)`
+
+2. **Ejecuta Ableton Live y reproduce el flujo que activa el debug.**
+
+3. **Conéctate vía telnet al puerto indicado:**
+   - Abre una terminal y ejecuta:
+     ```sh
+     telnet 127.0.0.1 4444
+     ```
+   - Si no especificaste puerto, se usará uno aleatorio y se mostrará en la consola de Ableton Live.
+
+4. **Usa los comandos estándar de pdb** para inspeccionar variables, avanzar paso a paso, etc.
+
+5. **Para salir del debug**, usa el comando `quit` en la sesión telnet.
+
+> Nota: Si tienes problemas de conexión, revisa firewalls o permisos de red en tu sistema.
 
 ---
 
