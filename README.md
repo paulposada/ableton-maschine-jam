@@ -1,0 +1,44 @@
+
+# MASCHINE JAM Scripts para Ableton Live 9
+
+Este proyecto contiene scripts en Python para integrar el controlador MASCHINE JAM con Ableton Live 9.
+
+## Requisitos
+- **Ableton Live 9** (imprescindible para utilizar estos scripts)
+- Python 2.7 o 3.x (según la versión soportada por tu instalación de Ableton Live)
+- MASCHINE JAM
+
+## Instalación
+1. Copia la carpeta de este proyecto en el directorio de scripts MIDI de Ableton Live. La ruta suele ser:
+   - **Windows:** `C:\\ProgramData\\Ableton\\Live 9 Suite\\Resources\\MIDI Remote Scripts\\`
+2. Reinicia Ableton Live.
+3. En las preferencias de Ableton Live, selecciona "MASCHINE JAM" como superficie de control y asigna el script.
+
+## Uso
+Una vez instalado, el controlador MASCHINE JAM funcionará con las funcionalidades personalizadas definidas en estos scripts.
+
+## Estructura del proyecto
+- Scripts principales en Python para el manejo de modos, botones, escenas y parámetros.
+- Carpeta `Stable/` para versiones estables de algunos módulos.
+- Carpeta `utils/` para utilidades adicionales.
+
+## Créditos
+Desarrollado por paulposada.
+
+---
+
+Si tienes dudas o sugerencias, abre un issue o contacta al autor.
+
+## RoadMap
+
+- seleccionar varios mute o varios solo (DONE)
+- Cambiar el color de los grupos de white a el color que se tenga el track (DONE)
+- Cuando este en modo pat length si presiono la rueda de browser generar accion recortar clip
+- Verificar bug de drum step pad, cuando este presionando lock para hacer cache de una nota, si la nota ya ha sido seleccioanda, entocnes deseleccionarla
+- Cambiar button browser, para que permita navegar en el browser de ableton y enviar las funciones actuales a aglun otra acción o boton
+- Cuando el jogwhell este en modo grupo cuando se presione permita ingresar un valor numerico positivo o negativo apretando cierta combinación de teclas
+    en sintesis el objetivo es poder pasar la necesidad de dejar el fadder de volumen en un numero entero
+- Mejorar la navegación entre devices???
+- Cuando se seleccione shift y trackbutton y sea un group abrir/cerrar el track group
+- Cuando se lance una nueva scene, no se van a quitar los que ya se estan reproducioendo antes (pensar)
+- Clear + seleccionar nota de drum pad = limpiar todo el grid
